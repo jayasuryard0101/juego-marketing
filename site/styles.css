@@ -8,6 +8,7 @@
   --bam-y: #ffd400; --bam-r: #ff2e3a; --bam-c: #19e3ff; --bam-p: #8b3dff;
   --ww-gold: #d6b25e; --ww-olive: #6d7a45; --ww-bg: #14170f; --ww-bg2: #1c2016;
   --hud-h: 64px;
+  --art-top: clamp(130px, 19vh, 200px);
   --f-body: 'Outfit', system-ui, sans-serif;
   --f-comic: 'Bangers', 'Outfit', sans-serif;
   --f-mil: 'Rajdhani', 'Outfit', sans-serif;
@@ -105,10 +106,11 @@ ul, ol { list-style: none; }
 .gcard-ww3 { margin-left: -7vw; clip-path: polygon(7vw 0, 100% 0, 100% 100%, 0 100%); }
 .select:hover .gcard { filter: brightness(.55) saturate(.8); }
 .select .gcard:hover { flex: 1.45; filter: none; }
-.gcard-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.05); transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
-.gcard-bam .gcard-bg { object-position: 42% 50%; }
-.gcard-ww3 .gcard-bg { object-position: 6% 50%; }
-.gcard:hover .gcard-bg { transform: scale(1.14); }
+/* art starts below the title block so heads are never hidden behind the headline */
+.gcard-bg { position: absolute; left: 0; right: 0; bottom: 0; top: var(--art-top); width: 100%; height: calc(100% - var(--art-top)); object-fit: cover; transform-origin: 50% 0; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 70px); mask-image: linear-gradient(180deg, transparent 0, #000 70px); }
+.gcard-bam .gcard-bg { object-position: 42% 0%; }
+.gcard-ww3 .gcard-bg { object-position: 8% 0%; }
+.gcard:hover .gcard-bg { transform: scale(1.08); }
 .gcard-shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.92) 6%, rgba(0,0,0,.35) 50%, rgba(0,0,0,.45)); }
 .gcard-ww3 .gcard-shade { background: linear-gradient(0deg, rgba(10,12,6,.94) 6%, rgba(10,12,6,.35) 50%, rgba(10,12,6,.5)); }
 .gcard-body { position: relative; z-index: 3; padding: 0 clamp(24px, 5vw, 80px) clamp(36px, 7vh, 70px); display: grid; gap: 12px; justify-items: start; max-width: 560px; }
@@ -446,6 +448,7 @@ ul, ol { list-style: none; }
   .select-title .eyebrow { background: none; padding: 0; }
   .gcard-bam .gcard-body, .gcard-ww3 .gcard-body { padding: 0 22px 44px; }
   .scroll-cue { display: none; }
+  .gcard-bg { top: 0; height: 100%; -webkit-mask-image: none; mask-image: none; object-position: 50% 15% !important; }
   .perks { grid-template-columns: 1fr; }
   .roster-stage { grid-template-columns: 1fr; }
   .roster-portraits { max-width: 340px; margin-inline: auto; width: 100%; }
