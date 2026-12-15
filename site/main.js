@@ -2,11 +2,12 @@
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const systemMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const motionPaused = () => systemMotion.matches || document.documentElement.dataset.motion === 'paused';
 
   /* ---------- Achievements ---------- */
   const ACH = {
-    start:        ['🎮', 'Press Start',          'Pick a game on the select screen'],
+    start:        ['🎮', 'Press Start',          'Explore one of the studio’s games'],
     'trailer-bam':['🎬', 'Squad Up',             'Watch the BAM teaser'],
     'trailer-ww3':['🪖', 'Boots on the Ground',  'Watch the WW3 teaser'],
     roster:       ['🧑‍🚀', 'Full Squad',           'Inspect all 7 BAM heroes'],
@@ -49,16 +50,14 @@
   });
   document.addEventListener('click', e => { if (!tpanel.hidden && !tpanel.contains(e.target)) { tpanel.hidden = true; tbtn.setAttribute('aria-expanded', 'false'); } });
 
-  /* ---------- HUD: scroll XP / level / header ---------- */
-  const hud = $('#hud'), fill = $('#xp-fill'), lvEl = $('#lv'), xp = $('#xp');
-  let lv = 1, ticking = false;
+  /* ---------- Header and reading progress ---------- */
+  const hud = $('#hud'), fill = $('#xp-fill');
+  let ticking = false;
   function onScroll() {
     ticking = false;
     const max = document.documentElement.scrollHeight - innerHeight;
     const p = max > 0 ? Math.min(scrollY / max, 1) : 0;
     fill.style.width = (p * 100).toFixed(1) + '%';
-    const nl = 1 + Math.floor(p * 9.999);
-    if (nl !== lv) { lv = nl; lvEl.textContent = lv; xp.classList.remove('lvlup'); void xp.offsetWidth; xp.classList.add('lvlup'); }
     hud.classList.toggle('scrolled', scrollY > 30);
     if (p > .985) unlock('max');
   }
@@ -77,10 +76,10 @@
   const co = new IntersectionObserver(es => es.forEach(en => {
     if (!en.isIntersecting) return;
     const el = en.target, end = +el.dataset.count, t0 = performance.now();
-    (function tick(t) { const p = Math.min((t - t0) / 1400, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(tick); })(t0);
+    (function tick(t) { const p = Math.min((t - t0) / 1400, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))); if (p < 1 && !motionPaused()) requestAnimationFrame(tick); else el.textContent = end; })(t0);
     co.unobserve(el);
   }), { threshold: .6 });
-  if (!reduce) $$('[data-count]').forEach(c => { c.textContent = '0'; co.observe(c); });
+  if (!motionPaused()) $$('[data-count]').forEach(c => co.observe(c));
 
   /* ---------- Game select ---------- */
   $$('[data-pick]').forEach(a => a.addEventListener('click', () => unlock('start')));
@@ -98,6 +97,9 @@
       $$('.player video').forEach(o => { if (o !== v) o.pause(); });
     };
     btn.addEventListener('click', start);
+    if (pl.id) $$('[data-play-teaser]').filter(link => link.hash === '#' + pl.id).forEach(link => {
+      link.addEventListener('click', start);
+    });
     v.addEventListener('play', () => { pl.classList.add('playing'); unlock(id); });
   });
 
@@ -136,7 +138,12 @@
   $$('[data-zoom]').forEach(b => b.addEventListener('click', () => { lbImg.src = b.dataset.zoom; lbImg.alt = $('img', b).alt; lb.hidden = false; }));
   const closeLb = () => { lb.hidden = true; lbImg.src = ''; };
   lb.addEventListener('click', closeLb);
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (!lb.hidden) closeLb(); tpanel.hidden = true; } });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (!lb.hidden) closeLb();
+    if (!tpanel.hidden) { tbtn.click(); tbtn.focus(); }
+    if (nav.classList.contains('open')) { burger.click(); burger.focus(); }
+  });
 
   /* ---------- WW3 manual / phone ---------- */
   const steps = $$('#manual .steps button'), shots = $$('#phone .screen img'), cap = $('#phone-cap');
@@ -152,10 +159,18 @@
   // auto-advance while the section is in view and the user has not interacted
   let auto = null, userTouched = false, cur = 0;
   steps.forEach(b => b.addEventListener('click', () => { userTouched = true; clearInterval(auto); }));
-  const mo = new IntersectionObserver(es => es.forEach(en => {
+  let manualVisible = false;
+  function syncManual() {
     clearInterval(auto);
-    if (en.isIntersecting && !userTouched && !reduce) auto = setInterval(() => { cur = (cur + 1) % steps.length; setStep(cur); }, 3600);
-  }), { threshold: .5 });
+    if (manualVisible && !userTouched && !motionPaused()) {
+      auto = setInterval(() => { cur = (cur + 1) % steps.length; setStep(cur); }, 3600);
+    }
+  }
+  const mo = new IntersectionObserver(([entry]) => {
+    manualVisible = entry.isIntersecting;
+    syncManual();
+  }, { threshold: .5 });
+  document.addEventListener('juego-motion-change', syncManual);
   mo.observe($('#manual'));
 
   /* ---------- Peace Shield toy ---------- */
@@ -175,9 +190,11 @@
   addEventListener('pointermove', e => { if (down) rail.scrollLeft = sl - (e.clientX - sx); });
 
   /* ---------- 3D tilt cards ---------- */
-  if (!reduce && matchMedia('(hover: hover)').matches) {
+  if (matchMedia('(hover: hover)').matches) {
     $$('.tilt').forEach(c => {
+      document.addEventListener('juego-motion-change', () => { if (motionPaused()) c.style.transform = ''; });
       c.addEventListener('pointermove', e => {
+        if (motionPaused()) return;
         const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
         c.style.transform = `perspective(800px) rotateY(${x * 14}deg) rotateX(${-y * 14}deg) translateY(-6px)`;
       });
@@ -192,9 +209,17 @@
     const email = $('#email').value.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'form-msg err'; msg.textContent = 'Enter a valid email to join.'; $('#email').focus(); return; }
     const games = $$('input[name="g"]:checked', form).map(i => i.value);
-    // TODO: connect to your email provider / backend. Currently stored only in this browser.
-    try { const q = JSON.parse(localStorage.getItem('juego-waitlist') || '[]'); q.push({ email, games, t: Date.now() }); localStorage.setItem('juego-waitlist', JSON.stringify(q)); } catch (e) {}
-    msg.className = 'form-msg'; msg.textContent = "You're on the list! Welcome, Player 1. 🎮";
+    try {
+      const entries = JSON.parse(localStorage.getItem('juego-waitlist') || '[]');
+      entries.push({ email, games, t: Date.now() });
+      localStorage.setItem('juego-waitlist', JSON.stringify(entries));
+    } catch {
+      msg.className = 'form-msg err';
+      msg.textContent = 'Your browser could not save this entry.';
+      return;
+    }
+    msg.className = 'form-msg';
+    msg.textContent = 'Your interests were saved in this browser.';
     form.reset(); $$('input[name="g"]', form).forEach((i, k) => { i.checked = k < 2; });
     unlock('waitlist'); confetti(60);
   });
@@ -208,7 +233,7 @@
   });
 
   function confetti(n) {
-    if (reduce) return;
+    if (motionPaused()) return;
     const cols = ['#ffd400', '#ff2e3a', '#19e3ff', '#8b3dff', '#ff8a1a', '#d6b25e'];
     for (let i = 0; i < n; i++) {
       const c = document.createElement('i'); c.className = 'confetti';
