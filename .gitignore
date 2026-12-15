@@ -1,0 +1,6 @@
+.claude/
+.DS_Store
+# raw source assets (web-sized copies live in site/assets)
+teaser_banners/
+LOGO/
+BAM_Teaser_16x9_Friday_v8.mp4

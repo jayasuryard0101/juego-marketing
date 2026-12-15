@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego Studios Blog | Game Marketing, Development &amp; Industry Insights</title>
+  <meta name="description" content="Insights on game marketing, game development, art and live-ops from the team at Juego Studios.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Juego Studios home">
+        <img src="assets/logo.png" alt="Juego Studios">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#featured">Featured</a>
+        <a href="#latest">Latest</a>
+        <a href="#topics">Topics</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="#contact" class="btn btn-small">Work With Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">The Juego Studios Blog</p>
+        <h1>Playbooks for games that <span class="grad">get found, loved &amp; played.</span></h1>
+        <p class="lead">Marketing strategies, launch tactics and behind-the-scenes lessons from the studio that builds and markets games for the world's biggest publishers.</p>
+        <form class="search" role="search" onsubmit="return false">
+          <input type="search" id="search" placeholder="Search articles, e.g. &quot;UA&quot;, &quot;launch&quot;, &quot;retention&quot;" aria-label="Search articles">
+          <button type="submit" class="btn">Search</button>
+        </form>
+        <ul class="stats">
+          <li><strong>500+</strong><span>Games delivered</span></li>
+          <li><strong>20+</strong><span>Years of play</span></li>
+          <li><strong>1B+</strong><span>Downloads supported</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Featured -->
+    <section class="section" id="featured">
+      <div class="container">
+        <h2 class="section-title">Featured story</h2>
+        <article class="featured card">
+          <div class="featured-media" style="--a:#e8281e;--b:#f7941d">
+            <span class="tag">Launch Strategy</span>
+            <div class="media-art">🚀</div>
+          </div>
+          <div class="featured-body">
+            <p class="meta">Dec 10, 2026 · 9 min read</p>
+            <h3>The 90-Day Game Launch Playbook: From Soft Launch to Global Release</h3>
+            <p>Most games don't fail because they're bad — they fail because nobody saw them. Here's the exact phased marketing calendar we use to take titles from a quiet soft launch to a chart-climbing global release.</p>
+            <div class="author">
+              <span class="avatar">JS</span>
+              <div><strong>Juego Marketing Team</strong><small>Growth &amp; Publishing</small></div>
+            </div>
+            <a href="#" class="btn">Read the playbook →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Topics -->
+    <section class="section alt" id="topics">
+      <div class="container">
+        <h2 class="section-title">Browse by topic</h2>
+        <div class="chips" id="chips">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="ua">User Acquisition</button>
+          <button class="chip" data-filter="aso">ASO</button>
+          <button class="chip" data-filter="social">Social &amp; Community</button>
+          <button class="chip" data-filter="liveops">Live Ops</button>
+          <button class="chip" data-filter="trends">Industry Trends</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest posts -->
+    <section class="section" id="latest">
+      <div class="container">
+        <h2 class="section-title">Latest articles</h2>
+        <div class="grid" id="grid">
+
+          <article class="card post" data-cat="ua">
+            <div class="thumb" style="--a:#f7941d;--b:#e8281e"><span class="tag">User Acquisition</span><i>🎯</i></div>
+            <div class="post-body">
+              <p class="meta">Dec 4, 2026 · 7 min read</p>
+              <h3><a href="#">Lowering CPI Without Killing Quality: 7 Creative Tests That Work</a></h3>
+              <p>How to iterate video ads fast, read the data correctly and scale winners without burning budget.</p>
+              <a class="more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card post" data-cat="aso">
+            <div class="thumb" style="--a:#6d6e71;--b:#2b2b2e"><span class="tag">ASO</span><i>🔍</i></div>
+            <div class="post-body">
+              <p class="meta">Nov 28, 2026 · 6 min read</p>
+              <h3><a href="#">App Store Optimization for Games: The Checklist We Give Every Client</a></h3>
+              <p>Icons, screenshots, keywords and localisation — the small changes that lift organic installs by double digits.</p>
+              <a class="more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card post" data-cat="social">
+            <div class="thumb" style="--a:#e8281e;--b:#8e1a14"><span class="tag">Social &amp; Community</span><i>💬</i></div>
+            <div class="post-body">
+              <p class="meta">Nov 20, 2026 · 5 min read</p>
+              <h3><a href="#">Building a Discord Community Before Your Game Even Ships</a></h3>
+              <p>Why your first 1,000 fans matter more than your first 100,000 installs — and how to find them.</p>
+              <a class="more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card post" data-cat="liveops">
+            <div class="thumb" style="--a:#f7941d;--b:#c25b00"><span class="tag">Live Ops</span><i>🔁</i></div>
+            <div class="post-body">
+              <p class="meta">Nov 12, 2026 · 8 min read</p>
+              <h3><a href="#">Event Calendars That Retain: A Live-Ops Framework for Mobile Games</a></h3>
+              <p>Seasonal events, battle passes and limited drops — how to plan content that keeps players returning.</p>
+              <a class="more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card post" data-cat="trends">
+            <div class="thumb" style="--a:#2b2b2e;--b:#e8281e"><span class="tag">Industry Trends</span><i>📈</i></div>
+            <div class="post-body">
+              <p class="meta">Nov 3, 2026 · 6 min read</p>
+              <h3><a href="#">5 Game Marketing Trends Defining 2027</a></h3>
+              <p>AI-generated creatives, creator-led launches, cross-platform play and what they mean for your budget.</p>
+              <a class="more" href="#">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card post" data-cat="ua social">
+            <div class="thumb" style="--a:#e8281e;--b:#f7941d"><span class="tag">Creator Marketing</span><i>🎬</i></div>
+            <div class="post-body">
+              <p class="meta">Oct 26, 2026 · 5 min read</p>
+              <h3><a href="#">Influencer Campaigns for Games: Picking Creators Who Actually Convert</a></h3>
+              <p>Beyond follower counts: the metrics and briefs that turn streamers and YouTubers into install drivers.</p>
+              <a class="more" href="#">Read more →</a>
+            </div>
+          </article>
+
+        </div>
+        <p class="empty" id="empty" hidden>No articles match your search. Try another keyword.</p>
+        <div class="center"><a href="#" class="btn btn-outline">Load more articles</a></div>
+      </div>
+    </section>
+
+    <!-- CTA band -->
+    <section class="cta" id="contact">
+      <div class="container cta-inner">
+        <div>
+          <h2>Ready to launch your next game?</h2>
+          <p>Talk to our team about development, art and go-to-market support.</p>
+        </div>
+        <a href="mailto:hello@example.com" class="btn btn-light">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section" id="newsletter">
+      <div class="container narrow">
+        <div class="news card">
+          <h2>Get the playbook in your inbox</h2>
+          <p>One practical game-marketing email every two weeks. No fluff, unsubscribe anytime.</p>
+          <form class="news-form" id="news-form">
+            <input type="email" placeholder="you@studio.com" required aria-label="Email address">
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+          <p class="form-msg" id="form-msg" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container foot">
+      <div>
+        <img src="assets/logo.png" alt="Juego Studios" class="foot-logo">
+        <p>Crafting games and the marketing that gets them played.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#featured">Featured</a>
+        <a href="#latest">Latest</a>
+        <a href="#topics">Topics</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="#">LinkedIn</a>
+        <a href="#">YouTube</a>
+        <a href="#">X / Twitter</a>
+      </div>
+    </div>
+    <div class="container copy">© <span id="year"></span> Juego Studios. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile nav
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+    // Filter + search
+    const cards = [...document.querySelectorAll('.post')];
+    const empty = document.getElementById('empty');
+    const search = document.getElementById('search');
+    let filter = 'all';
+
+    function apply() {
+      const q = search.value.trim().toLowerCase();
+      let shown = 0;
+      cards.forEach(c => {
+        const okCat = filter === 'all' || c.dataset.cat.split(' ').includes(filter);
+        const okText = !q || c.textContent.toLowerCase().includes(q);
+        const show = okCat && okText;
+        c.hidden = !show;
+        if (show) shown++;
+      });
+      empty.hidden = shown > 0;
+    }
+    document.getElementById('chips').addEventListener('click', e => {
+      const chip = e.target.closest('.chip');
+      if (!chip) return;
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      filter = chip.dataset.filter;
+      apply();
+      document.getElementById('latest').scrollIntoView({ behavior: 'smooth' });
+    });
+    search.addEventListener('input', apply);
+
+    // Newsletter (demo – wire to your email provider)
+    document.getElementById('news-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('form-msg').textContent = 'Thanks for subscribing! 🎮';
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
