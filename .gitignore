@@ -4,3 +4,6 @@
 teaser_banners/
 LOGO/
 BAM_Teaser_16x9_Friday_v8.mp4
+
+# local QA
+qa*.html

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juego-marketing.vercel.app/sitemap.xml

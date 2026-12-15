@@ -2,175 +2,568 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Juego Studios | We Build Games that Players Love</title>
-  <meta name="description" content="Juego Studios is a game development studio. Original IPs, co-development and live ops for a global audience.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <!-- ===== Primary SEO ===== -->
+  <title>Juego Studios | Game Studio Behind BAM: By Any Means &amp; WW3: End of Days</title>
+  <meta name="description" content="Juego Studios builds games players love. Meet BAM: By Any Means, a tactical 3v3 squad strategy game, and WW3: End of Days, a mobile war-strategy game. Watch the teasers and join the waitlist.">
+  <meta name="keywords" content="Juego Studios, game development studio, BAM By Any Means, tactical 3v3 strategy game, WW3 End of Days, mobile war strategy game, base building game, co-development, game art, live ops">
+  <meta name="author" content="Juego Studios">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://juego-marketing.vercel.app/">
+  <meta name="theme-color" content="#101014">
+  <meta name="color-scheme" content="dark">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- ===== Open Graph / Social ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Juego Studios">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://juego-marketing.vercel.app/">
+  <meta property="og:title" content="Juego Studios | Two Games. One Studio. BAM &amp; WW3: End of Days">
+  <meta property="og:description" content="Watch the teasers for BAM: By Any Means and WW3: End of Days, then join the waitlist. Games built player-first by Juego Studios.">
+  <meta property="og:image" content="https://juego-marketing.vercel.app/assets/img/og-image.jpg">
+  <meta property="og:image:secure_url" content="https://juego-marketing.vercel.app/assets/img/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Juego Studios: BAM By Any Means hero on the left, WW3 End of Days base-building screen on the right">
+  <meta property="og:video" content="https://juego-marketing.vercel.app/assets/video/ww3-teaser.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Juego Studios | BAM: By Any Means &amp; WW3: End of Days">
+  <meta name="twitter:description" content="Two games. One studio. Watch the teasers and join the waitlist.">
+  <meta name="twitter:image" content="https://juego-marketing.vercel.app/assets/img/og-image.jpg">
+  <meta name="twitter:image:alt" content="Juego Studios games: BAM By Any Means and WW3 End of Days">
+
+  <!-- ===== Icons ===== -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+
+  <!-- ===== Performance ===== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/bam/banner-squad.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/ww3/hero.jpg" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Bangers&family=Rajdhani:wght@500;600;700&family=Black+Ops+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+
+  <!-- ===== Structured data ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://juego-marketing.vercel.app/#org",
+        "name": "Juego Studios",
+        "url": "https://juego-marketing.vercel.app/",
+        "logo": "https://juego-marketing.vercel.app/assets/img/juego-logo.png",
+        "description": "Game development studio creating original, high-quality, player-first games for a global audience."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://juego-marketing.vercel.app/#website",
+        "url": "https://juego-marketing.vercel.app/",
+        "name": "Juego Studios",
+        "publisher": { "@id": "https://juego-marketing.vercel.app/#org" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "VideoGame",
+        "name": "BAM: By Any Means",
+        "description": "A squad-based tactical 3v3 strategy game with a unique Commander layer, built for competitive play.",
+        "genre": ["Strategy", "Tactical", "Action"],
+        "image": "https://juego-marketing.vercel.app/assets/img/bam/play-hero.jpg",
+        "publisher": { "@id": "https://juego-marketing.vercel.app/#org" },
+        "url": "https://juego-marketing.vercel.app/#bam"
+      },
+      {
+        "@type": "VideoGame",
+        "name": "WW3: End of Days",
+        "description": "A mobile war-strategy game: build your HQ, recruit colonels, train elite troops, command tanks and aircraft, conquer the battlefield and raise the Peace Shield. Coming soon.",
+        "genre": ["Strategy", "War", "Base building"],
+        "gamePlatform": "Mobile",
+        "image": "https://juego-marketing.vercel.app/assets/img/ww3/hero.jpg",
+        "publisher": { "@id": "https://juego-marketing.vercel.app/#org" },
+        "url": "https://juego-marketing.vercel.app/#ww3"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "BAM: By Any Means Teaser",
+        "description": "Official teaser for BAM: By Any Means, the tactical 3v3 strategy game from Juego Studios.",
+        "thumbnailUrl": "https://juego-marketing.vercel.app/assets/img/bam/play-hud.jpg",
+        "uploadDate": "2026-12-10",
+        "duration": "PT22S",
+        "contentUrl": "https://juego-marketing.vercel.app/assets/video/bam-teaser.mp4"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "WW3: End of Days Premium Teaser",
+        "description": "30-second teaser for WW3: End of Days, the mobile war-strategy game from Juego Studios.",
+        "thumbnailUrl": "https://juego-marketing.vercel.app/assets/img/ww3/hero.jpg",
+        "uploadDate": "2026-12-11",
+        "duration": "PT30S",
+        "contentUrl": "https://juego-marketing.vercel.app/assets/video/ww3-teaser.mp4"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What is BAM: By Any Means?",
+            "acceptedAnswer": { "@type": "Answer", "text": "BAM: By Any Means is a squad-based tactical 3v3 strategy game from Juego Studios, featuring a unique Commander layer and built for competitive play." } },
+          { "@type": "Question", "name": "What is WW3: End of Days?",
+            "acceptedAnswer": { "@type": "Answer", "text": "WW3: End of Days is a mobile war-strategy game where you build your HQ, recruit colonels and generals, train troops, command tanks and aircraft, join alliances and raise the Peace Shield to protect your base." } },
+          { "@type": "Question", "name": "When are the games releasing?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Both games are in development. Join the waitlist on this page to get reveals and launch news first." } },
+          { "@type": "Question", "name": "What does Juego Studios do?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Juego Studios is a game development studio offering full-cycle game production, co-development, art and animation, engineering, game design and live ops, alongside its own original games." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="scanlines" aria-hidden="true"></div>
 
-  <!-- ============ HEADER ============ -->
-  <header class="site-header" id="top">
-    <div class="container nav">
-      <a href="#top" class="brand" aria-label="Juego Studios home"><img src="assets/img/juego-logo.png" alt="Juego Studios"></a>
-      <nav class="nav-links" id="nav-links">
-        <a href="#games">Games</a>
-        <a href="#services">Services</a>
-        <a href="#work">Work</a>
+  <!-- ================= HUD / HEADER ================= -->
+  <header class="hud" id="hud">
+    <div class="hud-in">
+      <a href="#top" class="brand" aria-label="Juego Studios home"><img src="assets/img/juego-logo.png" width="400" height="182" alt="Juego Studios"></a>
+      <nav class="hud-nav" id="hud-nav" aria-label="Primary">
+        <a href="#select">Select Game</a>
+        <a href="#bam" class="n-bam">BAM</a>
+        <a href="#ww3" class="n-ww3">WW3</a>
         <a href="#studio">Studio</a>
-        <a href="#squad">Insights</a>
+        <a href="#faq">FAQ</a>
       </nav>
-      <a href="#contact" class="btn btn-sm nav-cta">Get in Touch <span>↗</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="xp" id="xp" title="Scroll to level up">
+        <span class="xp-lv">LV <b id="lv">1</b></span>
+        <span class="xp-bar"><i id="xp-fill"></i></span>
+      </div>
+      <button class="trophy-btn" id="trophy-btn" aria-label="Open achievements" aria-expanded="false">🏆 <b id="trophy-count">0</b>/<span id="trophy-total">9</span></button>
+      <a href="#join" class="btn btn-sm hud-cta">Join Waitlist</a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="trophy-panel" id="trophy-panel" hidden>
+      <h2>Achievements</h2>
+      <ul id="trophy-list"></ul>
+      <p class="tiny">Explore the page to unlock them all. Progress is saved in your browser.</p>
     </div>
   </header>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
 
-  <main>
-    <!-- ============ HERO ============ -->
-    <section class="hero">
-      <img class="hero-bg" src="assets/img/13_ByAnyMeans_panel_01.jpg" alt="">
-      <div class="hero-shade"></div>
-      <div class="container hero-inner">
-        <p class="eyebrow">A Game Development Studio</p>
-        <h1>We Build<br>Games that<br><em>Players Love</em></h1>
-        <p class="lead">From original IPs to co-development, we partner with studios and brands to create high-quality, player-first games for a global audience.</p>
-        <div class="hero-cta">
-          <a href="#contact" class="btn">Work With Us <span>↗</span></a>
-          <a href="#games" class="btn btn-ghost">Our Games <span>▷</span></a>
-        </div>
-        <ul class="badges">
-          <li><svg viewBox="0 0 24 24"><path d="M6 9h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.2 2L15 15H9l-1.8 2A3 3 0 0 1 2 15v-2a4 4 0 0 1 4-4zM8 11v3M6.5 12.5h3M16 12h.01M18 14h.01"/></svg><span>Full-Cycle<br>Game Development</span></li>
-          <li><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 5.5 2 5.5 5.5"/></svg><span>Experienced<br>Game Team</span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg><span>AAA Quality<br>Production</span></li>
-          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>Global<br>Delivery</span></li>
-        </ul>
+  <main id="main">
+
+    <!-- ================= HERO / GAME SELECT ================= -->
+    <section class="select" id="top" aria-labelledby="h1">
+      <div class="select-title">
+        <p class="eyebrow">Juego Studios &middot; Game Development Studio</p>
+        <h1 id="h1">We Build Games that <em>Players Love</em></h1>
+        <p class="select-sub"><span class="blink">&#9654;</span> Choose your game</p>
       </div>
+
+      <a class="gcard gcard-bam" href="#bam" data-pick="bam" aria-label="Explore BAM: By Any Means">
+        <img class="gcard-bg" src="assets/img/bam/banner-squad.jpg" width="1920" height="745" alt="The BAM squad: five heroes charging through a shattered battlefield" fetchpriority="high">
+        <div class="gcard-shade"></div>
+        <div class="gcard-body">
+          <span class="chip chip-live">In Development</span>
+          <img class="gcard-logo" src="assets/img/bam-logo.png" width="700" height="700" alt="BAM! By Any Means">
+          <p class="gcard-tag">Tactical 3v3 squad strategy</p>
+          <p class="gcard-line">Pick your squad. Command from above. Win <b>by any means</b>.</p>
+          <span class="btn btn-sm btn-bam">Explore BAM <span>&#8599;</span></span>
+        </div>
+      </a>
+
+      <a class="gcard gcard-ww3" href="#ww3" data-pick="ww3" aria-label="Explore WW3: End of Days">
+        <img class="gcard-bg" src="assets/img/ww3/hero.jpg" width="1920" height="1080" alt="WW3 End of Days: an elite soldier beside the base-building mobile game screen" fetchpriority="high">
+        <div class="gcard-shade"></div>
+        <div class="gcard-body">
+          <span class="chip chip-soon">Coming Soon</span>
+          <p class="ww3-logo"><span class="ww3-star">&#9733;</span><strong>WW3</strong><small>End of Days</small></p>
+          <p class="gcard-tag">Mobile war strategy</p>
+          <p class="gcard-line">Build your HQ. Lead the army. Raise the <b>Peace Shield</b>.</p>
+          <span class="btn btn-sm btn-ww3">Explore WW3 <span>&#8599;</span></span>
+        </div>
+      </a>
+      <a class="scroll-cue" href="#ticker" aria-label="Scroll down"><span></span></a>
     </section>
 
-    <!-- ============ FEATURED PROJECT ============ -->
-    <section class="featured" id="games">
-      <div class="container featured-grid">
-        <div class="featured-copy">
-          <p class="eyebrow dark">Featured Project</p>
-          <img class="bam-logo" src="assets/img/bam-logo.png" alt="BAM! By Any Means">
-          <h2>A Tactical 3v3 Strategy Game</h2>
-          <p>A squad-based tactical game with a unique Commander layer, built for competitive play.</p>
-          <div class="row">
-            <a href="#work" class="btn btn-sm">View Project <span>↗</span></a>
-            <button class="link-btn" id="open-trailer">Watch Trailer <span>▷</span></button>
+    <!-- ================= TICKER ================= -->
+    <div class="ticker" id="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>BAM! BY ANY MEANS</span><span>&#9733;</span><span>WW3: END OF DAYS</span><span>&#9733;</span><span>FULL-CYCLE GAME DEVELOPMENT</span><span>&#9733;</span><span>CO-DEVELOPMENT</span><span>&#9733;</span><span>LIVE OPS</span><span>&#9733;</span>
+        <span>BAM! BY ANY MEANS</span><span>&#9733;</span><span>WW3: END OF DAYS</span><span>&#9733;</span><span>FULL-CYCLE GAME DEVELOPMENT</span><span>&#9733;</span><span>CO-DEVELOPMENT</span><span>&#9733;</span><span>LIVE OPS</span><span>&#9733;</span>
+      </div>
+    </div>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats-strip" aria-label="Studio at a glance">
+      <ul class="container">
+        <li><strong data-count="2">2</strong><span>Games in Development</span></li>
+        <li><strong data-count="7">7</strong><span>BAM Heroes Revealed</span></li>
+        <li><strong data-count="8">8</strong><span>WW3 Core Systems</span></li>
+        <li><strong data-count="13">13</strong><span>Story Chapters</span></li>
+      </ul>
+    </section>
+
+    <!-- ================================================================= -->
+    <!-- ======================= MISSION 01 : BAM ======================== -->
+    <!-- ================================================================= -->
+    <section class="bam" id="bam" aria-labelledby="bam-h">
+      <div class="halftone" aria-hidden="true"></div>
+
+      <!-- Intro: split with trailer -->
+      <div class="container bam-intro">
+        <div class="bam-copy reveal">
+          <p class="mission">Mission 01</p>
+          <img class="bam-logo" src="assets/img/bam-logo.png" width="700" height="700" alt="BAM! By Any Means logo" loading="lazy">
+          <h2 id="bam-h">A Tactical 3v3 <span>Strategy Game</span></h2>
+          <p>A squad-based tactical game with a unique <b>Commander layer</b>, built for competitive play. Drop in with your team, read the battlefield from above, and take the win <i>by any means</i>.</p>
+          <ul class="perks">
+            <li><i>3v3</i><span>Squad-based matches</span></li>
+            <li><i>&#128065;</i><span>Commander layer overview</span></li>
+            <li><i>&#128293;</i><span>Fire, ice, arcane &amp; nature powers</span></li>
+            <li><i>&#127942;</i><span>Built for competitive play</span></li>
+          </ul>
+          <div class="cta-row">
+            <a href="#join" class="btn btn-bam">Join the Waitlist <span>&#8599;</span></a>
+            <a href="#bam-roster" class="btn btn-ghost">Meet the Heroes</a>
           </div>
         </div>
-        <div class="collage" aria-hidden="true">
-          <figure class="c1"><img class="crop" src="assets/img/04_Breach_panel_01.jpg" alt=""></figure>
-          <figure class="c2"><img class="crop" src="assets/img/05_TheDoor_panel_01.jpg" alt=""></figure>
-          <figure class="c3"><img class="crop" src="assets/img/01_Hook_panel_01.jpg" alt=""></figure>
+        <div class="player player-bam reveal" data-achv="trailer-bam">
+          <video preload="none" playsinline controls poster="assets/img/bam/play-hud.jpg" aria-label="BAM: By Any Means teaser trailer" data-src="assets/video/bam-teaser.mp4"></video>
+          <button class="play" aria-label="Play BAM teaser"><i>&#9654;</i><span>Watch Teaser<small>0:22</small></span></button>
+          <span class="rec">TEASER</span>
+        </div>
+      </div>
+
+      <!-- Hero select -->
+      <div class="container" id="bam-roster">
+        <header class="sec-head reveal">
+          <p class="mission">Hero Select</p>
+          <h3>Choose Your <span>Squad</span></h3>
+          <p>Seven heroes, seven playstyles. Tap a face to inspect them.</p>
+        </header>
+        <div class="roster reveal" id="roster">
+          <div class="roster-stage" aria-live="polite">
+            <div class="roster-portraits">
+              <img class="on" src="assets/img/bam/char-blaze.jpg" width="640" height="853" alt="Blaze, the one-eyed fire demolitions expert, grinning with a cigar" data-i="0">
+              <img src="assets/img/bam/char-hex.jpg" width="640" height="853" alt="Hex, the arcane specialist with a glowing purple eye" data-i="1" loading="lazy">
+              <img src="assets/img/bam/char-viper.jpg" width="640" height="853" alt="Viper, the green-lit marksman in a cap with a quiver of arrows" data-i="2" loading="lazy">
+              <img src="assets/img/bam/char-nova.jpg" width="640" height="853" alt="Nova, the field medic in a white coat and cyan goggles" data-i="3" loading="lazy">
+              <img src="assets/img/bam/char-ruby.jpg" width="640" height="853" alt="Ruby, the close-combat fighter in a red jacket with a staff" data-i="4" loading="lazy">
+              <img src="assets/img/bam/char-commander.jpg" width="640" height="853" alt="The Commander, a confident leader with glowing eyes" data-i="5" loading="lazy">
+              <img src="assets/img/bam/char-ace.jpg" width="640" height="853" alt="Ace, the field agent in sunglasses and tactical harness" data-i="6" loading="lazy">
+            </div>
+            <div class="roster-info">
+              <p class="role" id="r-role">Demolitions</p>
+              <h4 id="r-name">Blaze</h4>
+              <p id="r-bio">Walks into the blast radius on purpose. Flames follow his fist and the front line follows him.</p>
+              <dl class="bars">
+                <div><dt>Power</dt><dd><i id="b1"></i></dd></div>
+                <div><dt>Speed</dt><dd><i id="b2"></i></dd></div>
+                <div><dt>Support</dt><dd><i id="b3"></i></dd></div>
+              </dl>
+              <p class="tiny">Codenames and ratings are concept placeholders.</p>
+            </div>
+          </div>
+          <div class="roster-pick" role="tablist" aria-label="Select hero">
+            <button role="tab" aria-selected="true" class="on" data-i="0" aria-label="Blaze"><img src="assets/img/bam/char-blaze.jpg" alt="" width="96" height="128" loading="lazy"></button>
+            <button role="tab" aria-selected="false" data-i="1" aria-label="Hex"><img src="assets/img/bam/char-hex.jpg" alt="" width="96" height="128" loading="lazy"></button>
+            <button role="tab" aria-selected="false" data-i="2" aria-label="Viper"><img src="assets/img/bam/char-viper.jpg" alt="" width="96" height="128" loading="lazy"></button>
+            <button role="tab" aria-selected="false" data-i="3" aria-label="Nova"><img src="assets/img/bam/char-nova.jpg" alt="" width="96" height="128" loading="lazy"></button>
+            <button role="tab" aria-selected="false" data-i="4" aria-label="Ruby"><img src="assets/img/bam/char-ruby.jpg" alt="" width="96" height="128" loading="lazy"></button>
+            <button role="tab" aria-selected="false" data-i="5" aria-label="Commander"><img src="assets/img/bam/char-commander.jpg" alt="" width="96" height="128" loading="lazy"></button>
+            <button role="tab" aria-selected="false" data-i="6" aria-label="Ace"><img src="assets/img/bam/char-ace.jpg" alt="" width="96" height="128" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gameplay mosaic -->
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="mission">Gameplay</p>
+          <h3>Frames From the <span>Frontline</span></h3>
+          <p>Snapshots straight from the teaser. Tap any frame to go full screen.</p>
+        </header>
+        <div class="mosaic reveal">
+          <button class="m m1" data-zoom="assets/img/bam/play-hero.jpg" aria-label="Open frame: hero strikes a pose"><img src="assets/img/bam/play-hero.jpg" width="1600" height="900" alt="BAM hero standing in a castle courtyard" loading="lazy"><b>Hero Spawn</b></button>
+          <button class="m m2" data-zoom="assets/img/bam/play-cop.jpg" aria-label="Open frame: dual pistols"><img src="assets/img/bam/play-cop.jpg" width="1600" height="900" alt="BAM hero firing dual pistols in front of a burning vehicle" loading="lazy"><b>Dual Wield</b></button>
+          <button class="m m3" data-zoom="assets/img/bam/play-fire.jpg" aria-label="Open frame: fire power"><img src="assets/img/bam/play-fire.jpg" width="1600" height="900" alt="A hero unleashing a burst of fire" loading="lazy"><b>Fire Burst</b></button>
+          <button class="m m4" data-zoom="assets/img/bam/play-squad-iso.jpg" aria-label="Open frame: commander view"><img src="assets/img/bam/play-squad-iso.jpg" width="1600" height="900" alt="Top-down commander view of a squad on a stone plaza" loading="lazy"><b>Commander View</b></button>
+          <button class="m m5" data-zoom="assets/img/bam/play-bazooka.jpg" aria-label="Open frame: heavy weapons"><img src="assets/img/bam/play-bazooka.jpg" width="1600" height="900" alt="Two heroes hauling a heavy launcher on a snowy platform" loading="lazy"><b>Heavy Weapons</b></button>
+          <button class="m m6" data-zoom="assets/img/bam/play-hud.jpg" aria-label="Open frame: 3v3 HUD"><img src="assets/img/bam/play-hud.jpg" width="1600" height="900" alt="BAM gameplay with the match timer and three camera feeds" loading="lazy"><b>3v3 Live</b></button>
+          <button class="m m7" data-zoom="assets/img/bam/play-sniper.jpg" aria-label="Open frame: sniper hero"><img src="assets/img/bam/play-sniper.jpg" width="1600" height="900" alt="A female hero aiming a rifle against a teal sky" loading="lazy"><b>Sharpshooter</b></button>
+          <button class="m m8" data-zoom="assets/img/bam/play-duel.jpg" aria-label="Open frame: close combat"><img src="assets/img/bam/play-duel.jpg" width="1600" height="900" alt="Two heroes clashing beside a snow-covered train" loading="lazy"><b>Close Combat</b></button>
+        </div>
+      </div>
+
+      <!-- Comic story strip -->
+      <div class="story">
+        <img class="story-bg" src="assets/img/bam/banner-vs.jpg" width="1920" height="780" alt="The BAM squad facing the enemy across a floating battlefield" loading="lazy">
+        <div class="story-shade"></div>
+        <div class="container story-in">
+          <header class="sec-head left reveal">
+            <p class="mission">Lore</p>
+            <h3>13 Pages. <span>One Portal.</span></h3>
+            <p>A rift opens. A strike team goes in. Follow the story that kicks off the war.</p>
+          </header>
+          <div class="chapters">
+            <article class="chap reveal"><img src="assets/img/bam/ops.jpg" width="900" height="868" alt="SWAT team moving in at night beside an armoured truck" loading="lazy"><span>Ch. 03</span><h4>04:00 Hours</h4></article>
+            <article class="chap reveal"><img src="assets/img/bam/breach.jpg" width="900" height="868" alt="Heroes breaching a vault door in an explosion of sparks" loading="lazy"><span>Ch. 04</span><h4>The Breach</h4></article>
+            <article class="chap reveal"><img src="assets/img/bam/lab.jpg" width="900" height="868" alt="A glowing portal inside a high-tech lab" loading="lazy"><span>Ch. 02</span><h4>The Lab</h4></article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ SERVICES ============ -->
-    <section class="services" id="services">
-      <div class="container services-grid">
-        <div class="services-intro">
+    <!-- ================================================================= -->
+    <!-- ======================= MISSION 02 : WW3 ======================== -->
+    <!-- ================================================================= -->
+    <section class="ww3" id="ww3" aria-labelledby="ww3-h">
+      <div class="hex" aria-hidden="true"></div>
+
+      <!-- Intro: cinematic -->
+      <div class="ww3-hero">
+        <img src="assets/img/ww3/hero.jpg" width="1920" height="1080" alt="" loading="lazy" aria-hidden="true">
+        <div class="ww3-hero-shade"></div>
+        <div class="container ww3-hero-in">
+          <div class="reveal">
+            <p class="mission gold">Mission 02 // Classified</p>
+            <h2 id="ww3-h"><span class="ww3-big">WW3</span><span class="ww3-sub">End of Days</span></h2>
+            <p class="ww3-lead">Build your HQ. Recruit legendary commanders. Command tanks and aircraft. Conquer the battlefield, then raise the <b>Peace Shield</b> and hold the line. A mobile war-strategy game from Juego Studios.</p>
+            <div class="cta-row">
+              <a href="#join" class="btn btn-ww3">Join the Waitlist <span>&#8599;</span></a>
+              <a href="#ww3-teaser" class="btn btn-ghost">Watch the Teaser</a>
+            </div>
+            <p class="status"><i></i> Status: In development &mdash; coming soon</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teaser player: wide cinematic frame -->
+      <div class="container" id="ww3-teaser">
+        <div class="player player-ww3 reveal" data-achv="trailer-ww3">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <video preload="none" playsinline controls poster="assets/img/ww3/poster.jpg" aria-label="WW3: End of Days premium teaser, 30 seconds" data-src="assets/video/ww3-teaser.mp4"></video>
+          <button class="play" aria-label="Play WW3 teaser"><i>&#9654;</i><span>Play Premium Teaser<small>0:30</small></span></button>
+          <span class="rec">PREMIUM TEASER</span>
+        </div>
+      </div>
+
+      <!-- Interactive phone: 7 steps -->
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="mission gold">Field Manual</p>
+          <h3>Your Path to <span>Conquest</span></h3>
+          <p>Tap a step and watch the screen change. Real in-game footage, captured from the build.</p>
+        </header>
+        <div class="manual reveal" id="manual">
+          <ol class="steps" role="tablist" aria-label="WW3 gameplay steps">
+            <li><button role="tab" aria-selected="true" class="on" data-img="base"><b>01</b><span><strong>Build Your HQ</strong>Pick a plot, place your HQ and watch your command center rise.</span></button></li>
+            <li><button role="tab" aria-selected="false" data-img="colonels"><b>02</b><span><strong>Recruit Colonels</strong>Legendary commanders with unique skills lead your army.</span></button></li>
+            <li><button role="tab" aria-selected="false" data-img="generals"><b>03</b><span><strong>Promote Generals</strong>Rank up, level up and push firepower to the limit.</span></button></li>
+            <li><button role="tab" aria-selected="false" data-img="troop-marine"><b>04</b><span><strong>Train Elite Troops</strong>Riflemen, Marines, Rangers and Special Forces.</span></button></li>
+            <li><button role="tab" aria-selected="false" data-img="veh-tank"><b>05</b><span><strong>Command Tanks &amp; Aircraft</strong>Field battle tanks, howitzers and rocket batteries.</span></button></li>
+            <li><button role="tab" aria-selected="false" data-img="clash"><b>06</b><span><strong>Conquer the Battlefield</strong>Plant your flag and push the front line forward.</span></button></li>
+            <li><button role="tab" aria-selected="false" data-img="shield"><b>07</b><span><strong>Shield Your Base</strong>Raise the Peace Shield to block every attack.</span></button></li>
+          </ol>
+          <div class="phone-wrap">
+            <div class="phone" id="phone">
+              <i class="notch"></i>
+              <div class="screen">
+                <img class="on" data-k="base" src="assets/img/ww3/base.jpg" width="720" height="1280" alt="WW3 base-building screen with a fortified headquarters" loading="lazy">
+                <img data-k="colonels" src="assets/img/ww3/colonels.jpg" width="720" height="1280" alt="WW3 colonel menu showing a grid of commanders with star ratings" loading="lazy">
+                <img data-k="generals" src="assets/img/ww3/generals.jpg" width="720" height="1280" alt="WW3 general menu with rows of armoured generals" loading="lazy">
+                <img data-k="troop-marine" src="assets/img/ww3/troop-marine.jpg" width="720" height="1280" alt="WW3 troop training screen showing a Marine" loading="lazy">
+                <img data-k="veh-tank" src="assets/img/ww3/veh-tank.jpg" width="720" height="1280" alt="WW3 artillery screen showing a Main Battle Tank" loading="lazy">
+                <img data-k="clash" src="assets/img/ww3/clash.jpg" width="720" height="1280" alt="WW3 world map with alliance flags planted on contested territory" loading="lazy">
+                <img data-k="shield" src="assets/img/ww3/shield.jpg" width="720" height="1280" alt="WW3 base protected by a glowing Peace Shield dome" loading="lazy">
+              </div>
+              <span class="dome" aria-hidden="true"></span>
+            </div>
+            <p class="phone-cap" id="phone-cap">Step 01 / 07</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Commanders: trading cards -->
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="mission gold">Command Roster</p>
+          <h3>Legendary <span>Commanders</span></h3>
+          <p>Collect, rank up and deploy commanders whose skills turn the tide of war.</p>
+        </header>
+        <div class="cmd-grid">
+          <article class="cmd reveal tilt">
+            <figure><img src="assets/img/ww3/colonel-reyes.jpg" width="720" height="1280" alt="Colonel Dana Reyes in a green dress uniform" loading="lazy"></figure>
+            <div class="cmd-info">
+              <span class="tier">Colonel</span>
+              <h4>Dana Reyes</h4>
+              <div class="stars" aria-label="3 of 5 stars">&#9733;&#9733;&#9733;<i>&#9733;&#9733;</i></div>
+              <dl><div><dt>Rank</dt><dd>3</dd></div><div><dt>Level</dt><dd>26/50</dd></div><div><dt>Gathering</dt><dd>+17.9%</dd></div></dl>
+            </div>
+          </article>
+          <article class="cmd reveal tilt gen">
+            <figure><img src="assets/img/ww3/general-scott.jpg" width="720" height="1280" alt="General Charles Scott in full tactical gear holding a rifle" loading="lazy"></figure>
+            <div class="cmd-info">
+              <span class="tier">General</span>
+              <h4>Charles Scott</h4>
+              <div class="stars" aria-label="5 of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <dl><div><dt>Rank</dt><dd>5</dd></div><div><dt>Level</dt><dd>36/50</dd></div><div><dt>Firepower</dt><dd>+25.2%</dd></div></dl>
+            </div>
+          </article>
+          <div class="cmd-copy reveal">
+            <h4>Every commander is a build.</h4>
+            <ul>
+              <li><b>Rank up</b> to unlock stronger attributes</li>
+              <li><b>Level up</b> to boost gathering and firepower</li>
+              <li><b>Mix &amp; match</b> colonels and generals for your playstyle</li>
+            </ul>
+            <a href="#join" class="btn btn-sm btn-ww3">Get Early Access <span>&#8599;</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arsenal: horizontal scroller -->
+      <div class="arsenal">
+        <div class="container">
+          <header class="sec-head left reveal">
+            <p class="mission gold">Arsenal</p>
+            <h3>Land. Sea. <span>Sky.</span></h3>
+            <p>Infantry, artillery and air cavalry, each with its own training line.</p>
+          </header>
+        </div>
+        <div class="rail" id="rail" tabindex="0" aria-label="Arsenal gallery, scroll horizontally">
+          <article class="unit"><span>Infantry</span><img src="assets/img/ww3/arsenal-sf.jpg" width="720" height="570" alt="Special Forces trooper in full gear" loading="lazy"><h4>Special Forces</h4></article>
+          <article class="unit"><span>Artillery</span><img src="assets/img/ww3/arsenal-tank.jpg" width="720" height="570" alt="Main Battle Tank on the training screen" loading="lazy"><h4>Main Battle Tank</h4></article>
+          <article class="unit"><span>Artillery</span><img src="assets/img/ww3/arsenal-rocket.jpg" width="720" height="570" alt="Rocket Battery truck with missiles raised" loading="lazy"><h4>Rocket Battery</h4></article>
+          <article class="unit"><span>Air Cavalry</span><img src="assets/img/ww3/arsenal-heli.jpg" width="720" height="570" alt="Attack Helicopter hovering" loading="lazy"><h4>Attack Helicopter</h4></article>
+          <article class="unit"><span>Air Cavalry</span><img src="assets/img/ww3/arsenal-jet.jpg" width="720" height="570" alt="Strike Drone Wing stealth jet" loading="lazy"><h4>Strike Drone Wing</h4></article>
+        </div>
+        <p class="rail-hint">&#8596; Drag or scroll</p>
+      </div>
+
+      <!-- War: diagonal gallery + shield game -->
+      <div class="container war">
+        <header class="sec-head reveal">
+          <p class="mission gold">Theatre of War</p>
+          <h3>Alliances Clash. <span>Bases Burn.</span></h3>
+          <p>Team up with an alliance, claim territory and defend what you built.</p>
+        </header>
+        <div class="war-grid">
+          <figure class="w w1 reveal"><img src="assets/img/ww3/crash.jpg" width="720" height="1280" alt="A downed transport aircraft smoking on a desert map" loading="lazy"><figcaption>Crash Site</figcaption></figure>
+          <figure class="w w2 reveal"><img src="assets/img/ww3/clash-air.jpg" width="720" height="1280" alt="Territory border under air attack with aircraft wreckage" loading="lazy"><figcaption>Alliances Clash</figcaption></figure>
+          <div class="shield-card reveal" id="shield-card">
+            <div class="shield-visual">
+              <img src="assets/img/ww3/shield-inventory.jpg" width="720" height="1280" alt="Inventory item: Peace Shield blocks all attacks on your base for 8 hours" loading="lazy">
+              <span class="dome" aria-hidden="true"></span>
+            </div>
+            <div class="shield-text">
+              <p class="mission gold">Interactive</p>
+              <h4>Peace Shield</h4>
+              <p>Blocks all attacks on your base for 8 hours while you gather and regroup. Try it:</p>
+              <button class="btn btn-ww3" id="shield-btn" aria-pressed="false">Raise the Shield</button>
+              <p class="tiny" id="shield-msg">Your base is exposed.</p>
+            </div>
+          </div>
+          <figure class="w w3 reveal"><img src="assets/img/ww3/base.jpg" width="720" height="1280" alt="A fully upgraded WW3 command base" loading="lazy"><figcaption>Home Base</figcaption></figure>
+          <figure class="w w4 reveal"><img src="assets/img/ww3/shield.jpg" width="720" height="1280" alt="A base wrapped in the Peace Shield dome" loading="lazy"><figcaption>Shield Active</figcaption></figure>
+          <div class="war-quote reveal">
+            <ul>
+              <li><b>01</b> Plant your flag</li>
+              <li><b>02</b> Push the front line</li>
+              <li><b>03</b> Raise the Peace Shield</li>
+              <li><b>04</b> Hold the line</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Closing teaser end-card -->
+      <div class="endcard">
+        <img src="assets/img/ww3/endcard.jpg" width="1600" height="900" alt="WW3 End of Days title card with Coming Soon" loading="lazy">
+        <div class="endcard-shade"></div>
+        <div class="container reveal">
+          <h3 class="sr">War is coming.</h3>
+          <a href="#join" class="btn btn-ww3">Be First on the Battlefield <span>&#8599;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STUDIO ================= -->
+    <section class="studio" id="studio" aria-labelledby="studio-h">
+      <div class="container studio-grid">
+        <div class="studio-intro reveal">
           <p class="eyebrow">What We Do</p>
-          <h2>End-to-End<br>Game Development</h2>
-          <p>Concept to live ops — we bring games to life with a production-ready, scalable pipeline.</p>
-          <a href="#contact" class="btn btn-sm">Explore Services <span>↗</span></a>
+          <h2 id="studio-h">End-to-End<br>Game Development</h2>
+          <p>Concept to live ops. The same pipeline that ships our own games can power yours.</p>
+          <a href="#join" class="btn btn-sm">Talk to Us <span>&#8599;</span></a>
         </div>
         <div class="cards">
-          <article class="svc"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5zM3 13l9 5 9-5"/></svg><h3>Game Production</h3><p>Full-cycle development for PC, console &amp; mobile</p></article>
-          <article class="svc"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 5.5 2 5.5 5.5"/></svg><h3>Co-Development</h3><p>Scale your team with our experienced talent</p></article>
-          <article class="svc"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4zM14 7l3 3"/></svg><h3>Art &amp; Animation</h3><p>High-quality, game-ready assets and cinematic content</p></article>
-          <article class="svc"><svg viewBox="0 0 24 24"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/></svg><h3>Engineering</h3><p>Robust, scalable and performance-focused builds</p></article>
-          <article class="svc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg><h3>Live Ops</h3><p>Post-launch support, updates and content</p></article>
-          <article class="svc"><svg viewBox="0 0 24 24"><path d="M6 9h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.2 2L15 15H9l-1.8 2A3 3 0 0 1 2 15v-2a4 4 0 0 1 4-4zM8 11v3M6.5 12.5h3"/></svg><h3>Game Design</h3><p>Systems, balance and player-first experiences</p></article>
+          <article class="svc reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5zM3 13l9 5 9-5"/></svg><h3>Game Production</h3><p>Full-cycle development for PC, console &amp; mobile</p></article>
+          <article class="svc reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 5.5 2 5.5 5.5"/></svg><h3>Co-Development</h3><p>Scale your team with our experienced talent</p></article>
+          <article class="svc reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4zM14 7l3 3"/></svg><h3>Art &amp; Animation</h3><p>High-quality, game-ready assets and cinematic content</p></article>
+          <article class="svc reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/></svg><h3>Engineering</h3><p>Robust, scalable and performance-focused builds</p></article>
+          <article class="svc reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg><h3>Live Ops</h3><p>Post-launch support, updates and content</p></article>
+          <article class="svc reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.2 2L15 15H9l-1.8 2A3 3 0 0 1 2 15v-2a4 4 0 0 1 4-4zM8 11v3M6.5 12.5h3"/></svg><h3>Game Design</h3><p>Systems, balance and player-first experiences</p></article>
         </div>
       </div>
     </section>
 
-    <!-- ============ OUR WORK ============ -->
-    <section class="work" id="work">
-      <div class="container work-grid">
-        <div class="work-intro">
-          <p class="eyebrow dark">Our Work</p>
-          <h2>Inside BAM</h2>
-          <p>Original IP, built end to end — a tactical squad shooter with a Commander layer, from first sketch to teaser.</p>
-          <a href="#squad" class="link-btn red">Meet the Squad <span>↗</span></a>
-        </div>
-        <a href="#" class="tile"><img class="crop" src="assets/img/03_0400_panel_01.jpg" alt="SWAT squad approaching a bay door"><span class="tile-label">Tactical Ops</span><i>↗</i></a>
-        <a href="#" class="tile"><img class="crop" src="assets/img/10_TheSquad_panel_01.jpg" alt="The BAM squad"><span class="tile-label">Squad Roster</span><i>↗</i></a>
-        <a href="#" class="tile"><img class="crop" src="assets/img/02_TheLab_panel_01.jpg" alt="The lab and portal"><span class="tile-label">The Lab</span><i>↗</i></a>
+    <!-- ================= FAQ ================= -->
+    <section class="faq" id="faq" aria-labelledby="faq-h">
+      <div class="container narrow">
+        <h2 id="faq-h">Questions, Answered</h2>
+        <details class="reveal"><summary>What is BAM: By Any Means?</summary><p>A squad-based tactical 3v3 strategy game with a unique Commander layer, built for competitive play.</p></details>
+        <details class="reveal"><summary>What is WW3: End of Days?</summary><p>A mobile war-strategy game. Build your HQ, recruit colonels and generals, train troops, command tanks and aircraft, join alliances and raise the Peace Shield to protect your base.</p></details>
+        <details class="reveal"><summary>When are the games releasing?</summary><p>Both are in development. Join the waitlist below and we will send reveals and launch news first.</p></details>
+        <details class="reveal"><summary>Can Juego Studios build a game for us?</summary><p>Yes. We offer full-cycle production, co-development, art and animation, engineering, game design and live ops. Use the form below and tell us about your project.</p></details>
       </div>
     </section>
 
-    <!-- ============ SQUAD ============ -->
-    <section class="squad" id="squad">
+    <!-- ================= JOIN ================= -->
+    <section class="join" id="join" aria-labelledby="join-h">
       <div class="container">
-        <div class="squad-head">
-          <p class="eyebrow">The Squad</p>
-          <h2>Five Heroes. One Mission.</h2>
-        </div>
-        <div class="squad-row">
-          <article><img class="crop" src="assets/img/10_TheSquad_panel_02.jpg" alt="Demolitions hero"><h3>Blaze</h3><p>Demolitions</p></article>
-          <article><img class="crop" src="assets/img/10_TheSquad_panel_03.jpg" alt="Arcane hero"><h3>Hex</h3><p>Arcane Support</p></article>
-          <article><img class="crop" src="assets/img/10_TheSquad_panel_04.jpg" alt="Archer hero"><h3>Viper</h3><p>Marksman</p></article>
-          <article><img class="crop" src="assets/img/10_TheSquad_panel_05.jpg" alt="Medic hero"><h3>Nova</h3><p>Field Medic</p></article>
-          <article><img class="crop" src="assets/img/10_TheSquad_panel_06.jpg" alt="Brawler hero"><h3>Ruby</h3><p>Close Combat</p></article>
-        </div>
-        <p class="note">Hero names and roles are placeholders — rename to match your design docs.</p>
-      </div>
-    </section>
-
-    <!-- ============ BELIEF ============ -->
-    <section class="belief" id="studio">
-      <img class="belief-bg" src="assets/img/12_TheOtherSquad_panel_01.jpg" alt="">
-      <div class="belief-shade"></div>
-      <div class="container belief-inner">
-        <div class="belief-copy">
-          <p class="eyebrow">Our Belief</p>
-          <h2>Games for<br>a Global Audience</h2>
-          <p>We combine creative vision, technical excellence and a player-first mindset to build games that connect with players worldwide.</p>
-          <!-- TODO: replace with real studio figures -->
-          <ul class="stats">
-            <li><strong data-count="500" data-suffix="+">500+</strong><span>Game Assets Delivered</span></li>
-            <li><strong data-count="20" data-suffix="+">20+</strong><span>Years of Experience</span></li>
-            <li><strong data-count="18" data-suffix="+">18+</strong><span>Games &amp; Projects</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ NEWSLETTER ============ -->
-    <section class="loop" id="contact">
-      <div class="container">
-        <div class="loop-box">
-          <div class="loop-icon">✉</div>
-          <div class="loop-text">
-            <h3>Stay in the Loop</h3>
-            <p>Get studio updates, game reveals and behind-the-scenes from Juego Studios.</p>
+        <div class="join-box reveal">
+          <div class="join-text">
+            <p class="mission">Player 1 Ready?</p>
+            <h2 id="join-h">Join the Waitlist</h2>
+            <p>Reveals, teasers and early-access news. No spam, only loot.</p>
           </div>
-          <form class="loop-form" id="loop-form">
-            <input type="email" placeholder="Enter your email" required aria-label="Email address">
-            <button type="submit" class="btn">Subscribe <span>↗</span></button>
+          <form class="join-form" id="join-form" novalidate>
+            <fieldset>
+              <legend>I am excited about</legend>
+              <label class="pill"><input type="checkbox" name="g" value="BAM" checked><span>BAM</span></label>
+              <label class="pill"><input type="checkbox" name="g" value="WW3" checked><span>WW3</span></label>
+              <label class="pill"><input type="checkbox" name="g" value="Studio services"><span>Studio services</span></label>
+            </fieldset>
+            <div class="row">
+              <label class="sr" for="email">Email address</label>
+              <input id="email" type="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+              <button type="submit" class="btn">Press Start <span>&#8599;</span></button>
+            </div>
+            <p class="form-msg" id="form-msg" role="status"></p>
           </form>
         </div>
-        <p class="form-msg" id="form-msg" role="status"></p>
       </div>
     </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
+  <!-- ================= FOOTER ================= -->
   <footer class="site-footer">
     <div class="container foot">
       <div class="foot-brand">
-        <img src="assets/img/juego-logo.png" alt="Juego Studios">
+        <img src="assets/img/juego-logo.png" width="400" height="182" alt="Juego Studios" loading="lazy">
         <p>A game development studio creating original, high-quality games for a global audience.</p>
       </div>
-      <div><h4>Explore</h4><a href="#games">Games</a><a href="#services">Services</a><a href="#work">Work</a></div>
-      <div><h4>Studio</h4><a href="#studio">About Us</a><a href="#">Careers</a><a href="#contact">Contact</a></div>
+      <nav aria-label="Games"><h4>Games</h4><a href="#bam">BAM: By Any Means</a><a href="#ww3">WW3: End of Days</a></nav>
+      <nav aria-label="Studio"><h4>Studio</h4><a href="#studio">Services</a><a href="#faq">FAQ</a><a href="#join">Contact</a></nav>
       <div>
         <h4>Follow</h4>
         <div class="social">
@@ -182,19 +575,17 @@
       </div>
     </div>
     <div class="container copy">
-      <span>© <span id="year"></span> Juego Studios. All rights reserved.</span>
-      <span><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></span>
+      <span>&copy; <span id="year">2026</span> Juego Studios. All rights reserved.</span>
+      <span class="egg">Psst&hellip; try &uarr; &uarr; &darr; &darr; &larr; &rarr; &larr; &rarr; B A</span>
     </div>
   </footer>
 
-  <!-- ============ TRAILER MODAL ============ -->
-  <div class="modal" id="modal" hidden>
-    <div class="modal-box">
-      <button class="modal-close" id="close-trailer" aria-label="Close trailer">×</button>
-      <video id="trailer" controls preload="none" playsinline></video>
-    </div>
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lb-close" id="lb-close" aria-label="Close preview">&times;</button>
+    <img id="lb-img" alt="">
   </div>
 
-  <script src="main.js"></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
