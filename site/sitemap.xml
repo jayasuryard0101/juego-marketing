@@ -14,7 +14,7 @@
       <video:duration>30</video:duration>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://juego-marketing.vercel.app/assets/img/bam/banner-squad.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://juego-marketing.vercel.app/assets/img/bam/thumb.jpg</video:thumbnail_loc>
       <video:title>BAM: By Any Means Teaser</video:title>
       <video:description>Official teaser for BAM: By Any Means, the tactical 3v3 strategy game from Juego Studios.</video:description>
       <video:content_loc>https://juego-marketing.vercel.app/assets/video/bam-teaser.mp4</video:content_loc>
