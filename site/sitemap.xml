@@ -7,14 +7,14 @@
     <priority>1.0</priority>
     <image:image><image:loc>https://juego-marketing.vercel.app/assets/img/og-image.jpg</image:loc><image:title>Juego Studios: BAM and WW3 End of Days</image:title></image:image>
     <video:video>
-      <video:thumbnail_loc>https://juego-marketing.vercel.app/assets/img/ww3/hero.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://juego-marketing.vercel.app/assets/img/ww3/thumb.jpg</video:thumbnail_loc>
       <video:title>WW3: End of Days Premium Teaser</video:title>
       <video:description>30-second teaser for WW3: End of Days, the mobile war-strategy game from Juego Studios.</video:description>
       <video:content_loc>https://juego-marketing.vercel.app/assets/video/ww3-teaser.mp4</video:content_loc>
       <video:duration>30</video:duration>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://juego-marketing.vercel.app/assets/img/bam/play-hud.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://juego-marketing.vercel.app/assets/img/bam/banner-squad.jpg</video:thumbnail_loc>
       <video:title>BAM: By Any Means Teaser</video:title>
       <video:description>Official teaser for BAM: By Any Means, the tactical 3v3 strategy game from Juego Studios.</video:description>
       <video:content_loc>https://juego-marketing.vercel.app/assets/video/bam-teaser.mp4</video:content_loc>
